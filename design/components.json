@@ -1,0 +1,962 @@
+[
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "4:27",
+    "name": "Button",
+    "properties": {
+      "Label#4:0": {
+        "name": "Label",
+        "type": "TEXT",
+        "key": "Label#4:0"
+      },
+      "Variant": {
+        "name": "Variant",
+        "type": "VARIANT",
+        "key": "Variant",
+        "variantOptions": [
+          "Primary",
+          "Secondary",
+          "Tertiary"
+        ]
+      },
+      "State": {
+        "name": "State",
+        "type": "VARIANT",
+        "key": "State",
+        "variantOptions": [
+          "Default",
+          "Disabled"
+        ]
+      },
+      "Size": {
+        "name": "Size",
+        "type": "VARIANT",
+        "key": "Size",
+        "variantOptions": [
+          "Large",
+          "Small"
+        ]
+      }
+    },
+    "descendants": {
+      "TEXT[Label]": {
+        "type": "TEXT",
+        "name": "Label",
+        "nodeId": "4:4",
+        "textContent": "ボタン",
+        "references": {
+          "characters": "Label#4:0"
+        },
+        "variants": [
+          "Variant=Primary, State=Default, Size=Large",
+          "Variant=Primary, State=Default, Size=Small",
+          "Variant=Primary, State=Disabled, Size=Large",
+          "Variant=Primary, State=Disabled, Size=Small",
+          "Variant=Secondary, State=Default, Size=Large",
+          "Variant=Secondary, State=Default, Size=Small",
+          "Variant=Secondary, State=Disabled, Size=Large",
+          "Variant=Secondary, State=Disabled, Size=Small",
+          "Variant=Tertiary, State=Default, Size=Large",
+          "Variant=Tertiary, State=Default, Size=Small",
+          "Variant=Tertiary, State=Disabled, Size=Large",
+          "Variant=Tertiary, State=Disabled, Size=Small"
+        ]
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "4:94",
+    "name": "Icon",
+    "properties": {
+      "Name": {
+        "name": "Name",
+        "type": "VARIANT",
+        "key": "Name",
+        "variantOptions": [
+          "Close",
+          "Back",
+          "Chevron",
+          "More",
+          "Heart",
+          "Comment",
+          "Home",
+          "Camera",
+          "Work",
+          "Wallet",
+          "Coupon",
+          "Arrow"
+        ]
+      }
+    },
+    "descendants": {
+      "INSTANCE[X]": {
+        "type": "INSTANCE",
+        "name": "X",
+        "mainComponentName": "X",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Close"
+        ]
+      },
+      "INSTANCE[Chevron left]": {
+        "type": "INSTANCE",
+        "name": "Chevron left",
+        "mainComponentName": "Chevron left",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Back"
+        ]
+      },
+      "INSTANCE[Chevron right]": {
+        "type": "INSTANCE",
+        "name": "Chevron right",
+        "mainComponentName": "Chevron right",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Chevron"
+        ]
+      },
+      "INSTANCE[More horizontal]": {
+        "type": "INSTANCE",
+        "name": "More horizontal",
+        "mainComponentName": "More horizontal",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=More"
+        ]
+      },
+      "INSTANCE[Heart]": {
+        "type": "INSTANCE",
+        "name": "Heart",
+        "mainComponentName": "Heart",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Heart"
+        ]
+      },
+      "INSTANCE[Message circle]": {
+        "type": "INSTANCE",
+        "name": "Message circle",
+        "mainComponentName": "Message circle",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Comment"
+        ]
+      },
+      "INSTANCE[Home]": {
+        "type": "INSTANCE",
+        "name": "Home",
+        "mainComponentName": "Home",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Home"
+        ]
+      },
+      "INSTANCE[Camera]": {
+        "type": "INSTANCE",
+        "name": "Camera",
+        "mainComponentName": "Camera",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Camera"
+        ]
+      },
+      "INSTANCE[Briefcase]": {
+        "type": "INSTANCE",
+        "name": "Briefcase",
+        "mainComponentName": "Briefcase",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Work"
+        ]
+      },
+      "INSTANCE[Credit card]": {
+        "type": "INSTANCE",
+        "name": "Credit card",
+        "mainComponentName": "Credit card",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Wallet"
+        ]
+      },
+      "INSTANCE[Percent]": {
+        "type": "INSTANCE",
+        "name": "Percent",
+        "mainComponentName": "Percent",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Coupon"
+        ]
+      },
+      "INSTANCE[Arrow right]": {
+        "type": "INSTANCE",
+        "name": "Arrow right",
+        "mainComponentName": "Arrow right",
+        "references": {},
+        "properties": {},
+        "descendants": {},
+        "variants": [
+          "Name=Arrow"
+        ]
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "4:96",
+    "name": "StatusBar",
+    "properties": {},
+    "descendants": {
+      "TEXT[9:41]": {
+        "type": "TEXT",
+        "name": "9:41",
+        "nodeId": "4:97",
+        "textContent": "9:41",
+        "references": {}
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "4:110",
+    "name": "Header",
+    "properties": {
+      "Title#4:13": {
+        "name": "Title",
+        "type": "TEXT",
+        "key": "Title#4:13"
+      },
+      "Leading": {
+        "name": "Leading",
+        "type": "VARIANT",
+        "key": "Leading",
+        "variantOptions": [
+          "Close",
+          "Back"
+        ]
+      }
+    },
+    "descendants": {
+      "INSTANCE[Leading]": {
+        "type": "INSTANCE",
+        "name": "Leading",
+        "mainComponentName": "Icon",
+        "references": {},
+        "properties": {
+          "Name": {
+            "name": "Name",
+            "type": "VARIANT",
+            "key": "Name",
+            "variantOptions": [
+              "Close",
+              "Back"
+            ]
+          }
+        },
+        "descendants": {
+          "INSTANCE[X]": {
+            "type": "INSTANCE",
+            "name": "X",
+            "mainComponentName": "X",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Close",
+              "Name=Close"
+            ]
+          },
+          "INSTANCE[Chevron left]": {
+            "type": "INSTANCE",
+            "name": "Chevron left",
+            "mainComponentName": "Chevron left",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Back",
+              "Name=Back"
+            ]
+          }
+        },
+        "variants": [
+          "Leading=Close",
+          "Leading=Back"
+        ]
+      },
+      "TEXT[Title]": {
+        "type": "TEXT",
+        "name": "Title",
+        "nodeId": "4:102",
+        "textContent": "タイトル",
+        "references": {
+          "characters": "Title#4:13"
+        },
+        "variants": [
+          "Leading=Close",
+          "Leading=Back"
+        ]
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "4:111",
+    "name": "TabBar",
+    "properties": {},
+    "descendants": {
+      "INSTANCE[Icon]": {
+        "type": "INSTANCE",
+        "name": "Icon",
+        "mainComponentName": "Icon",
+        "references": {},
+        "properties": {
+          "Name": {
+            "name": "Name",
+            "type": "VARIANT",
+            "key": "Name",
+            "variantOptions": [
+              "Heart",
+              "Home",
+              "Camera",
+              "Work",
+              "Wallet"
+            ]
+          }
+        },
+        "descendants": {
+          "INSTANCE[Heart]": {
+            "type": "INSTANCE",
+            "name": "Heart",
+            "mainComponentName": "Heart",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Heart",
+              "Name=Heart",
+              "Name=Heart",
+              "Name=Heart",
+              "Name=Heart"
+            ]
+          },
+          "INSTANCE[Home]": {
+            "type": "INSTANCE",
+            "name": "Home",
+            "mainComponentName": "Home",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Home",
+              "Name=Home",
+              "Name=Home",
+              "Name=Home",
+              "Name=Home"
+            ]
+          },
+          "INSTANCE[Camera]": {
+            "type": "INSTANCE",
+            "name": "Camera",
+            "mainComponentName": "Camera",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Camera",
+              "Name=Camera",
+              "Name=Camera",
+              "Name=Camera",
+              "Name=Camera"
+            ]
+          },
+          "INSTANCE[Briefcase]": {
+            "type": "INSTANCE",
+            "name": "Briefcase",
+            "mainComponentName": "Briefcase",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Work",
+              "Name=Work",
+              "Name=Work",
+              "Name=Work",
+              "Name=Work"
+            ]
+          },
+          "INSTANCE[Credit card]": {
+            "type": "INSTANCE",
+            "name": "Credit card",
+            "mainComponentName": "Credit card",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Wallet",
+              "Name=Wallet",
+              "Name=Wallet",
+              "Name=Wallet",
+              "Name=Wallet"
+            ]
+          }
+        }
+      },
+      "TEXT[ホーム]": {
+        "type": "TEXT",
+        "name": "ホーム",
+        "nodeId": "4:116",
+        "textContent": "ホーム",
+        "references": {}
+      },
+      "TEXT[いいね！]": {
+        "type": "TEXT",
+        "name": "いいね！",
+        "nodeId": "4:121",
+        "textContent": "いいね！",
+        "references": {}
+      },
+      "TEXT[出品]": {
+        "type": "TEXT",
+        "name": "出品",
+        "nodeId": "4:126",
+        "textContent": "出品",
+        "references": {}
+      },
+      "TEXT[はたらく]": {
+        "type": "TEXT",
+        "name": "はたらく",
+        "nodeId": "4:131",
+        "textContent": "はたらく",
+        "references": {}
+      },
+      "TEXT[おさいふ]": {
+        "type": "TEXT",
+        "name": "おさいふ",
+        "nodeId": "4:136",
+        "textContent": "おさいふ",
+        "references": {}
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "5:29",
+    "name": "ListRow",
+    "properties": {
+      "Label#5:0": {
+        "name": "Label",
+        "type": "TEXT",
+        "key": "Label#5:0"
+      },
+      "Value#5:1": {
+        "name": "Value",
+        "type": "TEXT",
+        "key": "Value#5:1"
+      },
+      "Show Chevron#5:2": {
+        "name": "Show Chevron",
+        "type": "BOOLEAN",
+        "key": "Show Chevron#5:2"
+      }
+    },
+    "descendants": {
+      "TEXT[Label]": {
+        "type": "TEXT",
+        "name": "Label",
+        "nodeId": "5:30",
+        "textContent": "ラベル",
+        "references": {
+          "characters": "Label#5:0"
+        }
+      },
+      "TEXT[Value]": {
+        "type": "TEXT",
+        "name": "Value",
+        "nodeId": "5:32",
+        "textContent": "値",
+        "references": {
+          "characters": "Value#5:1"
+        }
+      },
+      "INSTANCE[Chevron]": {
+        "type": "INSTANCE",
+        "name": "Chevron",
+        "mainComponentName": "Icon",
+        "references": {
+          "visible": "Show Chevron#5:2"
+        },
+        "properties": {
+          "Name": {
+            "name": "Name",
+            "type": "VARIANT",
+            "key": "Name",
+            "variantOptions": [
+              "Chevron"
+            ]
+          }
+        },
+        "descendants": {
+          "INSTANCE[Chevron right]": {
+            "type": "INSTANCE",
+            "name": "Chevron right",
+            "mainComponentName": "Chevron right",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Chevron"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "5:42",
+    "name": "SummaryRow",
+    "properties": {
+      "Label#5:3": {
+        "name": "Label",
+        "type": "TEXT",
+        "key": "Label#5:3"
+      },
+      "Value#5:6": {
+        "name": "Value",
+        "type": "TEXT",
+        "key": "Value#5:6"
+      },
+      "Emphasis": {
+        "name": "Emphasis",
+        "type": "VARIANT",
+        "key": "Emphasis",
+        "variantOptions": [
+          "Default",
+          "Total"
+        ]
+      }
+    },
+    "descendants": {
+      "TEXT[Label]": {
+        "type": "TEXT",
+        "name": "Label",
+        "nodeId": "5:37",
+        "textContent": "項目",
+        "references": {
+          "characters": "Label#5:3"
+        },
+        "variants": [
+          "Emphasis=Default",
+          "Emphasis=Total"
+        ]
+      },
+      "TEXT[Value]": {
+        "type": "TEXT",
+        "name": "Value",
+        "nodeId": "5:38",
+        "textContent": "¥0",
+        "references": {
+          "characters": "Value#5:6"
+        },
+        "variants": [
+          "Emphasis=Default",
+          "Emphasis=Total"
+        ]
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "5:43",
+    "name": "CouponEntry",
+    "properties": {
+      "Label#5:9": {
+        "name": "Label",
+        "type": "TEXT",
+        "key": "Label#5:9"
+      },
+      "Value#5:10": {
+        "name": "Value",
+        "type": "TEXT",
+        "key": "Value#5:10"
+      }
+    },
+    "descendants": {
+      "INSTANCE[Icon]": {
+        "type": "INSTANCE",
+        "name": "Icon",
+        "mainComponentName": "Icon",
+        "references": {},
+        "properties": {
+          "Name": {
+            "name": "Name",
+            "type": "VARIANT",
+            "key": "Name",
+            "variantOptions": [
+              "Coupon",
+              "Arrow"
+            ]
+          }
+        },
+        "descendants": {
+          "INSTANCE[Percent]": {
+            "type": "INSTANCE",
+            "name": "Percent",
+            "mainComponentName": "Percent",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Coupon"
+            ]
+          },
+          "INSTANCE[Arrow right]": {
+            "type": "INSTANCE",
+            "name": "Arrow right",
+            "mainComponentName": "Arrow right",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Arrow"
+            ]
+          }
+        }
+      },
+      "TEXT[Label]": {
+        "type": "TEXT",
+        "name": "Label",
+        "nodeId": "5:48",
+        "textContent": "クーポン (1)",
+        "references": {
+          "characters": "Label#5:9"
+        }
+      },
+      "TEXT[Value]": {
+        "type": "TEXT",
+        "name": "Value",
+        "nodeId": "5:50",
+        "textContent": "¥1,000 OFF",
+        "references": {
+          "characters": "Value#5:10"
+        }
+      },
+      "INSTANCE[Arrow]": {
+        "type": "INSTANCE",
+        "name": "Arrow",
+        "mainComponentName": "Icon",
+        "references": {},
+        "properties": {
+          "Name": {
+            "name": "Name",
+            "type": "VARIANT",
+            "key": "Name",
+            "variantOptions": [
+              "Coupon",
+              "Arrow"
+            ]
+          }
+        },
+        "descendants": {
+          "INSTANCE[Percent]": {
+            "type": "INSTANCE",
+            "name": "Percent",
+            "mainComponentName": "Percent",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Coupon"
+            ]
+          },
+          "INSTANCE[Arrow right]": {
+            "type": "INSTANCE",
+            "name": "Arrow right",
+            "mainComponentName": "Arrow right",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Arrow"
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "5:81",
+    "name": "CouponCard",
+    "properties": {
+      "Amount#5:11": {
+        "name": "Amount",
+        "type": "TEXT",
+        "key": "Amount#5:11"
+      },
+      "Title#5:14": {
+        "name": "Title",
+        "type": "TEXT",
+        "key": "Title#5:14"
+      },
+      "Condition#5:17": {
+        "name": "Condition",
+        "type": "TEXT",
+        "key": "Condition#5:17"
+      },
+      "Expiry#5:20": {
+        "name": "Expiry",
+        "type": "TEXT",
+        "key": "Expiry#5:20"
+      },
+      "State": {
+        "name": "State",
+        "type": "VARIANT",
+        "key": "State",
+        "variantOptions": [
+          "Available",
+          "Unavailable"
+        ]
+      }
+    },
+    "descendants": {
+      "INSTANCE[Icon]": {
+        "type": "INSTANCE",
+        "name": "Icon",
+        "mainComponentName": "Icon",
+        "references": {},
+        "properties": {
+          "Name": {
+            "name": "Name",
+            "type": "VARIANT",
+            "key": "Name",
+            "variantOptions": [
+              "Coupon"
+            ]
+          }
+        },
+        "descendants": {
+          "INSTANCE[Percent]": {
+            "type": "INSTANCE",
+            "name": "Percent",
+            "mainComponentName": "Percent",
+            "references": {},
+            "properties": {},
+            "descendants": {},
+            "variants": [
+              "Name=Coupon",
+              "Name=Coupon"
+            ]
+          }
+        },
+        "variants": [
+          "State=Available",
+          "State=Unavailable"
+        ]
+      },
+      "TEXT[Amount]": {
+        "type": "TEXT",
+        "name": "Amount",
+        "nodeId": "5:60",
+        "textContent": "Amount",
+        "references": {
+          "characters": "Amount#5:11"
+        },
+        "variants": [
+          "State=Available",
+          "State=Unavailable"
+        ]
+      },
+      "TEXT[Title]": {
+        "type": "TEXT",
+        "name": "Title",
+        "nodeId": "5:61",
+        "textContent": "Title",
+        "references": {
+          "characters": "Title#5:14"
+        },
+        "variants": [
+          "State=Available",
+          "State=Unavailable"
+        ]
+      },
+      "TEXT[Condition]": {
+        "type": "TEXT",
+        "name": "Condition",
+        "nodeId": "5:64",
+        "textContent": "Condition",
+        "references": {
+          "characters": "Condition#5:17"
+        },
+        "variants": [
+          "State=Available",
+          "State=Unavailable"
+        ]
+      },
+      "TEXT[Expiry]": {
+        "type": "TEXT",
+        "name": "Expiry",
+        "nodeId": "5:65",
+        "textContent": "Expiry",
+        "references": {
+          "characters": "Expiry#5:20"
+        },
+        "variants": [
+          "State=Available",
+          "State=Unavailable"
+        ]
+      },
+      "INSTANCE[UseButton]": {
+        "type": "INSTANCE",
+        "name": "UseButton",
+        "mainComponentName": "Button",
+        "references": {},
+        "properties": {
+          "Label#4:0": {
+            "name": "Label",
+            "type": "TEXT",
+            "key": "Label#4:0"
+          },
+          "Variant": {
+            "name": "Variant",
+            "type": "VARIANT",
+            "key": "Variant",
+            "variantOptions": [
+              "Secondary"
+            ]
+          },
+          "State": {
+            "name": "State",
+            "type": "VARIANT",
+            "key": "State",
+            "variantOptions": [
+              "Default",
+              "Disabled"
+            ]
+          },
+          "Size": {
+            "name": "Size",
+            "type": "VARIANT",
+            "key": "Size",
+            "variantOptions": [
+              "Small"
+            ]
+          }
+        },
+        "descendants": {
+          "TEXT[Label]": {
+            "type": "TEXT",
+            "name": "Label",
+            "nodeId": "4:14",
+            "textContent": "ボタン",
+            "references": {
+              "characters": "Label#4:0"
+            },
+            "variants": [
+              "Variant=Secondary, State=Default, Size=Small",
+              "Variant=Secondary, State=Disabled, Size=Small",
+              "Variant=Secondary, State=Default, Size=Small",
+              "Variant=Secondary, State=Disabled, Size=Small"
+            ]
+          }
+        },
+        "variants": [
+          "State=Available",
+          "State=Unavailable"
+        ]
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "5:88",
+    "name": "Banner",
+    "properties": {
+      "Title#5:23": {
+        "name": "Title",
+        "type": "TEXT",
+        "key": "Title#5:23"
+      },
+      "Body#5:26": {
+        "name": "Body",
+        "type": "TEXT",
+        "key": "Body#5:26"
+      },
+      "Type": {
+        "name": "Type",
+        "type": "VARIANT",
+        "key": "Type",
+        "variantOptions": [
+          "Warning",
+          "Info"
+        ]
+      }
+    },
+    "descendants": {
+      "TEXT[Title]": {
+        "type": "TEXT",
+        "name": "Title",
+        "nodeId": "5:83",
+        "textContent": "タイトル",
+        "references": {
+          "characters": "Title#5:23"
+        },
+        "variants": [
+          "Type=Warning",
+          "Type=Info"
+        ]
+      },
+      "TEXT[Body]": {
+        "type": "TEXT",
+        "name": "Body",
+        "nodeId": "5:84",
+        "textContent": "本文",
+        "references": {
+          "characters": "Body#5:26"
+        },
+        "variants": [
+          "Type=Warning",
+          "Type=Info"
+        ]
+      }
+    }
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "5:89",
+    "name": "Thumbnail",
+    "properties": {},
+    "descendants": {}
+  },
+  {
+    "fileKey": "Lua6LfDprGG1pYHCGEhXlt",
+    "nodeId": "5:90",
+    "name": "Avatar",
+    "properties": {},
+    "descendants": {}
+  }
+]

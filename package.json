@@ -1,0 +1,21 @@
+{
+  "name": "mini-ds-workspace",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p react/tsconfig.json",
+    "test": "tsx --tsconfig react/tsconfig.json --test react/tests/*.test.tsx",
+    "codeconnect:parse": "node scripts/code-connect.cjs connect parse --dir code-connect/react --config code-connect/react/figma.config.json --outFile design/react-parsed.json && node scripts/code-connect.cjs connect parse --dir code-connect/swift --config code-connect/swift/figma.config.json --outFile design/swift-parsed.json"
+  },
+  "devDependencies": {
+    "@figma/code-connect": "1.4.9",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.0",
+    "tsx": "^4.20.0"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  }
+}
