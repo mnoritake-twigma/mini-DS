@@ -1,0 +1,268 @@
+[
+  {
+    "nodeId": "4:3",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-3",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"primary\"}\n state={\"default\"}\n size={\"large\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:5",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-5",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"primary\"}\n state={\"default\"}\n size={\"small\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:7",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-7",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"primary\"}\n state={\"disabled\"}\n size={\"large\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:9",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-9",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"primary\"}\n state={\"disabled\"}\n size={\"small\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:11",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-11",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"secondary\"}\n state={\"default\"}\n size={\"large\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:13",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-13",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"secondary\"}\n state={\"default\"}\n size={\"small\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:15",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-15",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"secondary\"}\n state={\"disabled\"}\n size={\"large\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:17",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-17",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"secondary\"}\n state={\"disabled\"}\n size={\"small\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:19",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-19",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"tertiary\"}\n state={\"default\"}\n size={\"large\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:21",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-21",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"tertiary\"}\n state={\"default\"}\n size={\"small\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:23",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-23",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"tertiary\"}\n state={\"disabled\"}\n size={\"large\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:25",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-25",
+    "snippet": "<Button\n label={\"ボタン\"}\n variant={\"tertiary\"}\n state={\"disabled\"}\n size={\"small\"}\n/>\n",
+    "language": "React",
+    "component": "Button"
+  },
+  {
+    "nodeId": "4:29",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-29",
+    "snippet": "<Icon\n name={\"close\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:39",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-39",
+    "snippet": "<Icon\n name={\"back\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:44",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-44",
+    "snippet": "<Icon\n name={\"chevron\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:49",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-49",
+    "snippet": "<Icon\n name={\"more\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:54",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-54",
+    "snippet": "<Icon\n name={\"heart\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:59",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-59",
+    "snippet": "<Icon\n name={\"comment\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:64",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-64",
+    "snippet": "<Icon\n name={\"home\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:69",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-69",
+    "snippet": "<Icon\n name={\"camera\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:74",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-74",
+    "snippet": "<Icon\n name={\"work\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:79",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-79",
+    "snippet": "<Icon\n name={\"wallet\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:84",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-84",
+    "snippet": "<Icon\n name={\"coupon\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:89",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-89",
+    "snippet": "<Icon\n name={\"arrow\"}\n/>\n",
+    "language": "React",
+    "component": "Icon"
+  },
+  {
+    "nodeId": "4:96",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-96",
+    "snippet": "<StatusBar\n time={\"9:41\"}\n/>\n",
+    "language": "React",
+    "component": "StatusBar"
+  },
+  {
+    "nodeId": "4:98",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-98",
+    "snippet": "<Header\n title={\"タイトル\"}\n leading={\"close\"}\n leadingIcon={<Icon\n name={\"close\"}\n/>\n}\n/>\n",
+    "language": "React",
+    "component": "Header"
+  },
+  {
+    "nodeId": "4:104",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-104",
+    "snippet": "<Header\n title={\"タイトル\"}\n leading={\"back\"}\n leadingIcon={<Icon\n name={\"back\"}\n/>\n}\n/>\n",
+    "language": "React",
+    "component": "Header"
+  },
+  {
+    "nodeId": "4:111",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-111",
+    "snippet": "<TabBar\n items={[{id: \"0\", label: \"ホーム\", icon: <Icon\n name={\"home\"}\n/>\n},\n{id: \"1\", label: \"いいね！\", icon: <Icon\n name={\"heart\"}\n/>\n},\n{id: \"2\", label: \"出品\", icon: <Icon\n name={\"camera\"}\n/>\n},\n{id: \"3\", label: \"はたらく\", icon: <Icon\n name={\"work\"}\n/>\n},\n{id: \"4\", label: \"おさいふ\", icon: <Icon\n name={\"wallet\"}\n/>\n},\n]} selectedId=\"0\"\n/>\n",
+    "language": "React",
+    "component": "TabBar"
+  },
+  {
+    "nodeId": "5:29",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-29",
+    "snippet": "<ListRow\n label={\"ラベル\"}\n value={\"値\"}\n showChevron={true}\n chevron={<Icon\n name={\"chevron\"}\n/>\n}\n/>\n",
+    "language": "React",
+    "component": "ListRow"
+  },
+  {
+    "nodeId": "5:36",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-36",
+    "snippet": "<SummaryRow\n label={\"項目\"}\n value={\"¥0\"}\n emphasis={\"default\"}\n/>\n",
+    "language": "React",
+    "component": "SummaryRow"
+  },
+  {
+    "nodeId": "5:39",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-39",
+    "snippet": "<SummaryRow\n label={\"項目\"}\n value={\"¥0\"}\n emphasis={\"total\"}\n/>\n",
+    "language": "React",
+    "component": "SummaryRow"
+  },
+  {
+    "nodeId": "5:43",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-43",
+    "snippet": "<CouponEntry\n label={\"クーポン (1)\"}\n value={\"¥1,000 OFF\"}\n icon={<Icon\n name={\"coupon\"}\n/>\n}\n arrow={<Icon\n name={\"arrow\"}\n/>\n}\n/>\n",
+    "language": "React",
+    "component": "CouponEntry"
+  },
+  {
+    "nodeId": "5:55",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-55",
+    "snippet": "<CouponCard\n amount={\"Amount\"}\n title={\"Title\"}\n condition={\"Condition\"}\n expiry={\"Expiry\"}\n state={\"available\"}\n icon={<Icon\n name={\"coupon\"}\n/>\n}\n useButton={<Button\n label={\"使う\"}\n variant={\"secondary\"}\n state={\"default\"}\n size={\"small\"}\n/>\n}\n/>\n",
+    "language": "React",
+    "component": "CouponCard"
+  },
+  {
+    "nodeId": "5:68",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-68",
+    "snippet": "<CouponCard\n amount={\"Amount\"}\n title={\"Title\"}\n condition={\"Condition\"}\n expiry={\"Expiry\"}\n state={\"unavailable\"}\n icon={<Icon\n name={\"coupon\"}\n/>\n}\n useButton={<Button\n label={\"使えません\"}\n variant={\"secondary\"}\n state={\"disabled\"}\n size={\"small\"}\n/>\n}\n/>\n",
+    "language": "React",
+    "component": "CouponCard"
+  },
+  {
+    "nodeId": "5:82",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-82",
+    "snippet": "<Banner\n title={\"タイトル\"}\n body={\"本文\"}\n type={\"warning\"}\n/>\n",
+    "language": "React",
+    "component": "Banner"
+  },
+  {
+    "nodeId": "5:85",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-85",
+    "snippet": "<Banner\n title={\"タイトル\"}\n body={\"本文\"}\n type={\"info\"}\n/>\n",
+    "language": "React",
+    "component": "Banner"
+  },
+  {
+    "nodeId": "5:89",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-89",
+    "snippet": "<Thumbnail\n \n/>\n",
+    "language": "React",
+    "component": "Thumbnail"
+  },
+  {
+    "nodeId": "5:90",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-90",
+    "snippet": "<Avatar\n \n/>\n",
+    "language": "React",
+    "component": "Avatar"
+  }
+]

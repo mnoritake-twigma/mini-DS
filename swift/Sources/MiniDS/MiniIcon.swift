@@ -1,6 +1,7 @@
 import SwiftUI
 public struct MiniIcon: View {
  public enum Name: String, CaseIterable { case close, back, chevron, more, heart, comment, home, camera, work, wallet, coupon, arrow }
+ @Environment(\.miniIconTint) private var inheritedColor
  public let name: Name; public var size: CGFloat?; public var color: Color?
  public init(name: Name, size: CGFloat? = nil, color: Color? = nil) { self.name=name; self.size=size; self.color=color }
  private var metrics: (CGFloat, CGFloat, Color) { switch name {
@@ -183,7 +184,7 @@ p.move(to: CGPoint(x:7.99998, y:12.6667))
 p.addLine(to: CGPoint(x:12.6666, y:8.00004))
 p.addLine(to: CGPoint(x:7.99998, y:3.33337))
 }
- context.stroke(p, with: .color(color ?? m.2), style: StrokeStyle(lineWidth:m.1,lineCap:.round,lineJoin:.round))
+ context.stroke(p, with: .color(color ?? inheritedColor ?? m.2), style: StrokeStyle(lineWidth:m.1,lineCap:.round,lineJoin:.round))
  }.frame(width:size ?? metrics.0,height:size ?? metrics.0).clipped().accessibilityHidden(true)
  }
 }

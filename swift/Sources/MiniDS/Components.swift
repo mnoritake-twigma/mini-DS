@@ -1,4 +1,8 @@
 import SwiftUI
+private struct MiniIconTintKey: EnvironmentKey { static let defaultValue: Color? = nil }
+extension EnvironmentValues {
+ var miniIconTint: Color? { get { self[MiniIconTintKey.self] } set { self[MiniIconTintKey.self] = newValue } }
+}
 
 public struct MiniButton: View {
  public enum Variant: String { case primary, secondary, tertiary }
@@ -52,7 +56,7 @@ public struct MiniCouponCard:View {
  public enum State:String {case available,unavailable}
  let amount:String;let title:String;let condition:String;let expiry:String;let state:State;let icon:AnyView?;let useButton:AnyView?;let onUse:()->Void
  public init(amount:String,title:String,condition:String,expiry:String,state:State = .available,icon:AnyView? = nil,useButton:AnyView? = nil,onUse:@escaping ()->Void = {}){self.amount=amount;self.title=title;self.condition=condition;self.expiry=expiry;self.state=state;self.icon=icon;self.useButton=useButton;self.onUse=onUse}
- public var body:some View {VStack(alignment:.leading,spacing:4){HStack(spacing:6){icon ?? AnyView(MiniIcon(name:.coupon,color:state == .available ? MiniTokens.colorPrimary:MiniTokens.colorTextTertiary));Text(amount).font(.custom("NotoSansJP-Bold",size:20))}.foregroundStyle(state == .available ? MiniTokens.colorPrimary:MiniTokens.colorTextTertiary);Text(title).font(.custom("NotoSansJP-Bold",size:14));HStack(spacing:8){VStack(alignment:.leading,spacing:2){Text(condition);Text(expiry)}.font(.custom("NotoSansJP-Regular",size:12)).foregroundStyle(state == .available ? MiniTokens.colorTextSecondary:MiniTokens.colorTextTertiary);Spacer();(useButton ?? AnyView(MiniButton(label:state == .available ? "使う":"使えません",variant:.secondary,state:state == .available ? .default:.disabled,size:.small,action:onUse))).disabled(state == .unavailable)}}.frame(maxWidth:.infinity,alignment:.leading).padding(12).foregroundStyle(state == .available ? MiniTokens.colorTextPrimary:MiniTokens.colorTextTertiary).background(MiniTokens.colorBgBase,in:RoundedRectangle(cornerRadius:8)).overlay(RoundedRectangle(cornerRadius:8).stroke(MiniTokens.colorBorderDashed,style:StrokeStyle(lineWidth:1,dash:[4,4])))}
+ public var body:some View {VStack(alignment:.leading,spacing:4){HStack(spacing:6){icon ?? AnyView(MiniIcon(name:.coupon,color:state == .available ? MiniTokens.colorPrimary:MiniTokens.colorTextTertiary));Text(amount).font(.custom("NotoSansJP-Bold",size:20))}.foregroundStyle(state == .available ? MiniTokens.colorPrimary:MiniTokens.colorTextTertiary);Text(title).font(.custom("NotoSansJP-Bold",size:14));HStack(spacing:8){VStack(alignment:.leading,spacing:2){Text(condition);Text(expiry)}.font(.custom("NotoSansJP-Regular",size:12)).foregroundStyle(state == .available ? MiniTokens.colorTextSecondary:MiniTokens.colorTextTertiary);Spacer();(useButton ?? AnyView(MiniButton(label:state == .available ? "使う":"使えません",variant:.secondary,state:state == .available ? .default:.disabled,size:.small,action:onUse))).disabled(state == .unavailable)}}.environment(\.miniIconTint, state == .unavailable ? MiniTokens.colorTextTertiary : nil).frame(maxWidth:.infinity,alignment:.leading).padding(12).foregroundStyle(state == .available ? MiniTokens.colorTextPrimary:MiniTokens.colorTextTertiary).background(MiniTokens.colorBgBase,in:RoundedRectangle(cornerRadius:8)).overlay(RoundedRectangle(cornerRadius:8).stroke(MiniTokens.colorBorderDashed,style:StrokeStyle(lineWidth:1,dash:[4,4])))}
 }
 public struct MiniBanner:View {
  public enum Kind:String {case warning,info}

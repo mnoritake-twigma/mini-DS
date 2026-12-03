@@ -1,0 +1,268 @@
+[
+  {
+    "nodeId": "4:3",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-3",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`primary`,\n state: .`default`,\n size: .`large`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:5",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-5",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`primary`,\n state: .`default`,\n size: .`small`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:7",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-7",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`primary`,\n state: .`disabled`,\n size: .`large`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:9",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-9",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`primary`,\n state: .`disabled`,\n size: .`small`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:11",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-11",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`secondary`,\n state: .`default`,\n size: .`large`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:13",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-13",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`secondary`,\n state: .`default`,\n size: .`small`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:15",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-15",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`secondary`,\n state: .`disabled`,\n size: .`large`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:17",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-17",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`secondary`,\n state: .`disabled`,\n size: .`small`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:19",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-19",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`tertiary`,\n state: .`default`,\n size: .`large`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:21",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-21",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`tertiary`,\n state: .`default`,\n size: .`small`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:23",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-23",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`tertiary`,\n state: .`disabled`,\n size: .`large`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:25",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-25",
+    "snippet": "MiniButton(\n label: \"ボタン\",\n variant: .`tertiary`,\n state: .`disabled`,\n size: .`small`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniButton"
+  },
+  {
+    "nodeId": "4:29",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-29",
+    "snippet": "MiniIcon(\n name: .`close`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:39",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-39",
+    "snippet": "MiniIcon(\n name: .`back`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:44",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-44",
+    "snippet": "MiniIcon(\n name: .`chevron`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:49",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-49",
+    "snippet": "MiniIcon(\n name: .`more`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:54",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-54",
+    "snippet": "MiniIcon(\n name: .`heart`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:59",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-59",
+    "snippet": "MiniIcon(\n name: .`comment`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:64",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-64",
+    "snippet": "MiniIcon(\n name: .`home`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:69",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-69",
+    "snippet": "MiniIcon(\n name: .`camera`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:74",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-74",
+    "snippet": "MiniIcon(\n name: .`work`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:79",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-79",
+    "snippet": "MiniIcon(\n name: .`wallet`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:84",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-84",
+    "snippet": "MiniIcon(\n name: .`coupon`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:89",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-89",
+    "snippet": "MiniIcon(\n name: .`arrow`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniIcon"
+  },
+  {
+    "nodeId": "4:96",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-96",
+    "snippet": "MiniStatusBar(\n time: \"9:41\"\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniStatusBar"
+  },
+  {
+    "nodeId": "4:98",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-98",
+    "snippet": "MiniHeader(\n title: \"タイトル\",\n leading: .`close`,\n leadingIcon: AnyView(MiniIcon(\n name: .`close`\n)\n)\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniHeader"
+  },
+  {
+    "nodeId": "4:104",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-104",
+    "snippet": "MiniHeader(\n title: \"タイトル\",\n leading: .`back`,\n leadingIcon: AnyView(MiniIcon(\n name: .`back`\n)\n)\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniHeader"
+  },
+  {
+    "nodeId": "4:111",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=4-111",
+    "snippet": "MiniTabBar(\n items: [MiniTabItem(id: \"0\", label: \"ホーム\", icon: AnyView(MiniIcon(\n name: .`home`\n)\n)),\nMiniTabItem(id: \"1\", label: \"いいね！\", icon: AnyView(MiniIcon(\n name: .`heart`\n)\n)),\nMiniTabItem(id: \"2\", label: \"出品\", icon: AnyView(MiniIcon(\n name: .`camera`\n)\n)),\nMiniTabItem(id: \"3\", label: \"はたらく\", icon: AnyView(MiniIcon(\n name: .`work`\n)\n)),\nMiniTabItem(id: \"4\", label: \"おさいふ\", icon: AnyView(MiniIcon(\n name: .`wallet`\n)\n)),\n], selectedID: \"0\"\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniTabBar"
+  },
+  {
+    "nodeId": "5:29",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-29",
+    "snippet": "MiniListRow(\n label: \"ラベル\",\n value: \"値\",\n showChevron: true,\n chevron: AnyView(MiniIcon(\n name: .`chevron`\n)\n)\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniListRow"
+  },
+  {
+    "nodeId": "5:36",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-36",
+    "snippet": "MiniSummaryRow(\n label: \"項目\",\n value: \"¥0\",\n emphasis: .`default`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniSummaryRow"
+  },
+  {
+    "nodeId": "5:39",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-39",
+    "snippet": "MiniSummaryRow(\n label: \"項目\",\n value: \"¥0\",\n emphasis: .`total`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniSummaryRow"
+  },
+  {
+    "nodeId": "5:43",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-43",
+    "snippet": "MiniCouponEntry(\n label: \"クーポン (1)\",\n value: \"¥1,000 OFF\",\n icon: AnyView(MiniIcon(\n name: .`coupon`\n)\n),\n arrow: AnyView(MiniIcon(\n name: .`arrow`\n)\n)\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniCouponEntry"
+  },
+  {
+    "nodeId": "5:55",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-55",
+    "snippet": "MiniCouponCard(\n amount: \"Amount\",\n title: \"Title\",\n condition: \"Condition\",\n expiry: \"Expiry\",\n state: .`available`,\n icon: AnyView(MiniIcon(\n name: .`coupon`\n)\n),\n useButton: AnyView(MiniButton(\n label: \"使う\",\n variant: .`secondary`,\n state: .`default`,\n size: .`small`\n)\n)\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniCouponCard"
+  },
+  {
+    "nodeId": "5:68",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-68",
+    "snippet": "MiniCouponCard(\n amount: \"Amount\",\n title: \"Title\",\n condition: \"Condition\",\n expiry: \"Expiry\",\n state: .`unavailable`,\n icon: AnyView(MiniIcon(\n name: .`coupon`\n)\n),\n useButton: AnyView(MiniButton(\n label: \"使えません\",\n variant: .`secondary`,\n state: .`disabled`,\n size: .`small`\n)\n)\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniCouponCard"
+  },
+  {
+    "nodeId": "5:82",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-82",
+    "snippet": "MiniBanner(\n title: \"タイトル\",\n body: \"本文\",\n type: .`warning`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniBanner"
+  },
+  {
+    "nodeId": "5:85",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-85",
+    "snippet": "MiniBanner(\n title: \"タイトル\",\n body: \"本文\",\n type: .`info`\n)\n",
+    "language": "SwiftUI",
+    "component": "MiniBanner"
+  },
+  {
+    "nodeId": "5:89",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-89",
+    "snippet": "MiniThumbnail(\n \n)\n",
+    "language": "SwiftUI",
+    "component": "MiniThumbnail"
+  },
+  {
+    "nodeId": "5:90",
+    "nodeUrl": "https://www.figma.com/file/Lua6LfDprGG1pYHCGEhXlt?node-id=5-90",
+    "snippet": "MiniAvatar(\n \n)\n",
+    "language": "SwiftUI",
+    "component": "MiniAvatar"
+  }
+]

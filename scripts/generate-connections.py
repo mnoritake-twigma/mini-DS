@@ -25,7 +25,7 @@ for framework in ['react','swift']:
   if name=='TabBar':
    lines+=['let items = figma.code``;','const tabs = instance.findConnectedInstances(n => n.name === "Icon");','const labels = ["ホーム","いいね！","出品","はたらく","おさいふ"];','for (let i=0;i<tabs.length;i++) {','const tab=tabs[i]; if(tab.type !== "INSTANCE") continue;','const icon=tab.executeTemplate().example;','const id=quoted(String(i)); const label=quoted(instance.findText(labels[i]).textContent);']
    lines.append('items = figma.code`${items}MiniTabItem(id: ${id}, label: ${label}, icon: AnyView(${icon})),\n`;' if swift else 'items = figma.code`${items}{id: ${id}, label: ${label}, icon: ${icon}},\n`;')
-   lines.append('}');args.append('items: [${items}]' if swift else 'items={[${items}]}')
+   lines.append('}');args.append('items: [${items}], selectedID: "0"' if swift else 'items={[${items}]} selectedId="0"')
   snippet=cn+'(\n '+',\n '.join(args)+'\n)\n' if swift else '<'+cn+'\n '+'\n '.join(args)+'\n/>\n'
   imports=['import SwiftUI','import MiniDS'] if swift else [f'import {{ {cn} }} from "@mnoritake/mini-ds"','import "@mnoritake/mini-ds/styles.css"']
   lines+=['export default {',f' id: {json.dumps(cn)},',f' imports: {json.dumps(imports)},',f' example: figma.code`{snippet}`,',' metadata: {nestable:true}','}']
